@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,tenure,MonthlyCharges,Contract,PaymentMethod,Churn
+1001,Female,0,1,29.85,Month-to-month,Electronic check,Yes
+1002,Male,0,34,56.95,One year,Mailed check,No
+1003,Female,0,2,53.85,Month-to-month,Electronic check,Yes
+1004,Male,1,45,42.30,Two year,Bank transfer,No
+1005,Female,0,8,70.70,Month-to-month,Credit card,Yes
+1006,Male,0,22,89.10,One year,Credit card,No
+1007,Female,1,12,99.65,Month-to-month,Electronic check,Yes
+1008,Male,0,60,49.95,Two year,Bank transfer,No
+1009,Female,0,5,75.50,Month-to-month,Electronic check,Yes
+1010,Male,0,72,35.25,Two year,Mailed check,No
